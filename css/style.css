@@ -108,3 +108,42 @@ a {
 .footer .fas {
   color: #BF0F12;
 }
+
+@media only screen and (max-width: 600px) {
+  .container {
+    width: 90%;
+    margin: 0 auto;
+  }
+  .banner {
+    padding: 100px 20px;
+    text-align: center;
+  }
+  .banner h1 {
+    font-size: 28px;
+  }
+  .banner p {
+    font-size: 16px;
+  }
+  .btn {
+    padding: 12px 25px;
+    font-size: 0.9rem;
+  }
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+  .card img {
+    width: 100px;
+  }
+  .footer {
+    padding: 40px 20px;
+  }
+  .footer a {
+    font-size: 24px;
+    margin: 0 10px;
+  }
+}
